@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pixhack",
+  "version": "${version}",
+  "name": "PIX HACK v1.8",
+  "description": "Echtes Visual X-Ray (gesamte Sichtweite), 48m OP-Sucht Anti-Xray Radar, Smart-KillAura mit 50ms ShieldBreak & einstellbares Fliegen fuer Minecraft 1.21.11 (Fabric).",
+  "authors": [
+    "PixelHD-Codes",
+    "PixHack"
+  ],
+  "license": "MIT",
+  "icon": "assets/pixhack/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.example.pixhack.PixHackClient"
+    ]
+  },
+  "mixins": [
+    "pixhack.mixins.json"
+  ],
+  "custom": {
+    "modmenu": {
+      "badges": [
+        "client"
+      ]
+    }
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
